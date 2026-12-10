@@ -1,5 +1,14 @@
 [  
   {
+    "date": "2026-12-10",
+    "name": "Lose Yourself: Controlling the Model",
+    "description": "NeurIPS 2026 Creative AI paper and poster on agency in an interactive EEG installation.",
+    "category": "AI research",
+    "type": "public",
+    "url": "https://www.rahimadatia.com/lose-yourself/",
+    "source": "https://www.rahimadatia.com/lose-yourself/Lose_Yourself_Controlling_the_Model_NeurIPS_2026_CreativeAI.pdf"
+  },
+  {
     "date": "2026-07-02",
     "name": "On the Optimization of Life, AI, and the Sleep-walking Brain",
     "description": "Are we optimizing for the right thing?",
